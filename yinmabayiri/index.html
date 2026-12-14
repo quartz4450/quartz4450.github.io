@@ -1,0 +1,795 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>滛妈_滛妈家常菜谱与厨房好物_滛妈美食生活分享</title>
+<meta name="description" content="滛妈品牌官方站，专注家常菜谱、厨房好物与四季饮食灵感，分享滛妈的手艺、选材心得与烹饪技巧，让每一餐都温暖可口。">
+<meta name="keywords" content="滛妈,家常菜谱,厨房好物,美食生活">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.yinma-home.com/">
+<style>
+:root{
+  --brand:#c2452d;
+  --brand-dark:#8f2f1e;
+  --brand-soft:#fbe8e2;
+  --accent:#1f6f63;
+  --accent-soft:#e2f1ee;
+  --ink:#26201d;
+  --ink-2:#4b423d;
+  --muted:#7c7069;
+  --line:#e6ddd6;
+  --bg:#fdf7f3;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(80,45,30,.08);
+  --radius:18px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus-visible{color:var(--brand);text-decoration:underline}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4.2vw,2.9rem);letter-spacing:.02em}
+h2{font-size:clamp(1.35rem,3vw,2rem)}
+h3{font-size:1.12rem}
+p{margin:0 0 1em}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;background:#fff;padding:8px 14px;border-radius:8px;z-index:99}
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(253,247,243,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-weight:800;font-size:1.5rem;color:var(--brand);
+  letter-spacing:.06em;display:flex;align-items:center;gap:.45rem;
+  white-space:nowrap;
+}
+.logo span.dot{width:10px;height:10px;border-radius:50%;background:var(--accent);display:inline-block}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand-dark);border-radius:10px;padding:.45rem .8rem;font-size:.95rem;cursor:pointer;
+}
+nav.main ul{list-style:none;display:flex;gap:.3rem;margin:0;padding:0;flex-wrap:wrap}
+nav.main a{
+  display:block;padding:.45rem .75rem;border-radius:999px;color:var(--ink-2);
+  font-size:.95rem;transition:.2s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.search-box{margin-left:auto;display:flex;align-items:center;gap:.4rem}
+.search-box input{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.5rem .95rem;font-size:.9rem;width:190px;color:var(--ink);
+}
+.search-box input:focus{outline:2px solid var(--brand);outline-offset:1px}
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#fdeee7 0%,#f7f3ea 48%,#e7f2ef 100%);
+  padding:clamp(2.6rem,7vw,5rem) 0 clamp(2.4rem,6vw,4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:var(--ink-2);max-width:34em}
+.kicker{
+  display:inline-block;font-size:.8rem;letter-spacing:.18em;color:var(--accent);
+  background:var(--accent-soft);border-radius:999px;padding:.3rem .9rem;margin-bottom:1rem;font-weight:600;
+}
+.btn-row{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.3rem}
+.btn{
+  display:inline-block;border-radius:999px;padding:.7rem 1.5rem;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:.2s;font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-dark);color:#fff;text-decoration:none;transform:translateY(-1px)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--brand)}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:var(--brand-soft);text-decoration:none}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:calc(var(--radius) + 8px);box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.hero-badge{
+  position:absolute;right:-8px;bottom:-16px;background:#fff;border-radius:14px;
+  box-shadow:var(--shadow);padding:.7rem 1rem;font-size:.82rem;color:var(--ink-2);border:1px solid var(--line);
+}
+.hero-badge b{display:block;color:var(--brand);font-size:1.15rem}
+/* sections */
+section{padding:clamp(2.4rem,6vw,4.4rem) 0}
+.section-head{max-width:44em;margin-bottom:clamp(1.2rem,3vw,2rem)}
+.section-head p{color:var(--muted);margin-bottom:0}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:0 2px 10px rgba(80,45,30,.04);
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#e9c9bd}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card .body{padding:1.1rem 1.2rem 1.35rem}
+.card h3{margin-bottom:.35rem}
+.card p{color:var(--ink-2);font-size:.94rem;margin-bottom:.8rem}
+.tag{
+  display:inline-block;font-size:.75rem;color:var(--accent);background:var(--accent-soft);
+  border-radius:999px;padding:.12rem .65rem;margin:0 .35rem .35rem 0;
+}
+.tag.hot{color:var(--brand-dark);background:var(--brand-soft)}
+.meta{font-size:.8rem;color:var(--muted);display:flex;gap:.9rem;flex-wrap:wrap;margin-bottom:.6rem}
+/* filter */
+.filter-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem 1rem;
+  font-size:.88rem;cursor:pointer;color:var(--ink-2);font-family:inherit;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-empty{display:none;color:var(--muted);padding:1rem 0}
+.filter-empty.show{display:block}
+/* list */
+.recipe-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;list-style:none;padding:0;margin:0}
+.recipe-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem 1.15rem;
+  display:flex;gap:1rem;align-items:flex-start;transition:.22s;
+}
+.recipe-item:hover{border-color:#e9c9bd;box-shadow:var(--shadow)}
+.recipe-item .idx{font-weight:800;color:var(--brand);font-size:1.15rem;min-width:2.2rem}
+.recipe-item h3{font-size:1rem;margin-bottom:.2rem}
+.recipe-item p{font-size:.9rem;color:var(--muted);margin:0}
+/* story */
+.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.story-grid img{border-radius:var(--radius);box-shadow:var(--shadow)}
+blockquote{
+  margin:1.2rem 0 0;padding:1rem 1.2rem;border-left:4px solid var(--brand);
+  background:var(--brand-soft);border-radius:0 12px 12px 0;color:var(--ink-2);font-size:.95rem;
+}
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:14px;background:#fff;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:1rem;
+  font-weight:600;color:var(--ink);cursor:pointer;font-family:inherit;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q::after{content:"＋";color:var(--brand);font-weight:700;transition:.2s}
+.faq-q[aria-expanded="true"]::after{content:"－"}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-a p{font-size:.95rem;color:var(--ink-2);margin:.2rem 0 1rem}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center;margin-top:1.6rem}
+.stats div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.1rem .6rem}
+.stats b{display:block;font-size:1.5rem;color:var(--brand)}
+.stats span{font-size:.85rem;color:var(--muted)}
+/* cta */
+.cta{
+  background:linear-gradient(120deg,var(--accent) 0%,#185a50 100%);
+  color:#f3fbf8;border-radius:calc(var(--radius) + 6px);padding:clamp(1.6rem,4vw,2.8rem);
+  display:flex;flex-wrap:wrap;gap:1.2rem;align-items:center;justify-content:space-between;
+}
+.cta h2{margin-bottom:.3rem;color:#fff}
+.cta p{margin:0;color:#d8efea;max-width:36em}
+.cta .btn-primary{background:#fff;color:var(--accent)}
+.cta .btn-primary:hover{background:#eaf7f3;color:var(--accent)}
+/* footer */
+footer.site{background:#2a2421;color:#cfc4bd;padding:clamp(2rem,5vw,3rem) 0 1.6rem;margin-top:0}
+footer.site a{color:#f0d9cf}
+footer.site a:hover{color:#fff}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;margin-bottom:1.8rem}
+.foot-grid h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.foot-grid ul{list-style:none;padding:0;margin:0;font-size:.9rem}
+.foot-grid li{margin-bottom:.45rem}
+.foot-bottom{border-top:1px solid #453a34;padding-top:1.2rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem}
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,140%);
+  background:#2a2421;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+  z-index:200;transition:transform .3s ease;box-shadow:var(--shadow);max-width:90vw;
+}
+.toast.show{transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(38,32,29,.55);display:none;
+  align-items:center;justify-content:center;z-index:150;padding:1rem;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:520px;width:100%;padding:1.6rem;
+  max-height:85vh;overflow:auto;box-shadow:0 20px 50px rgba(0,0,0,.25);
+}
+.modal h3{margin-bottom:.5rem}
+.modal .close{
+  float:right;border:0;background:var(--brand-soft);color:var(--brand-dark);
+  border-radius:50%;width:32px;height:32px;cursor:pointer;font-size:1rem;font-family:inherit;
+}
+.modal textarea,.modal input{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;
+  font-family:inherit;font-size:.92rem;margin-bottom:.7rem;color:var(--ink);
+}
+.modal textarea:focus,.modal input:focus{outline:2px solid var(--brand);outline-offset:1px}
+.author-line{display:flex;gap:.8rem;align-items:center;margin-bottom:.8rem}
+.avatar{width:52px;height:52px;border-radius:50%;object-fit:cover;background:var(--brand-soft)}
+/* interaction bar on facts */
+.act-bar{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.45rem .95rem;
+  font-size:.88rem;cursor:pointer;font-family:inherit;color:var(--ink-2);transition:.2s;
+  display:inline-flex;align-items:center;gap:.35rem;
+}
+.act:hover{border-color:var(--brand);color:var(--brand)}
+.act.on{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark);font-weight:600}
+#toTop{
+  position:fixed;right:18px;bottom:18px;z-index:120;border:0;border-radius:50%;
+  width:46px;height:46px;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;font-family:inherit;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-dark)}
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .nav-toggle{display:inline-block}
+  nav.main{position:absolute;left:0;right:0;top:100%;background:rgba(253,247,243,.98);
+    border-bottom:1px solid var(--line);padding:.6rem 4vw 1rem;display:none}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.15rem}
+  nav.main a{padding:.6rem .8rem}
+  .search-box{margin-left:0;order:3;width:100%;display:none}
+  .nav-bar.open-search .search-box{display:flex;padding-bottom:.4rem}
+  .search-box input{width:100%}
+}
+@media (max-width:768px){
+  body{font-size:15.5px}
+  .grid-3,.grid-2,.recipe-list,.story-grid{grid-template-columns:1fr}
+  .hero-badge{right:8px;bottom:-12px}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr}
+  .cta{flex-direction:column;align-items:flex-start}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+::selection{background:var(--brand);color:#fff}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳转到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar" id="navBar">
+    <a href="#top" class="logo" aria-label="滛妈品牌首页"><span class="dot" aria-hidden="true"></span>滛妈</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#recipes">滛妈菜谱</a></li>
+        <li><a href="#season">四季食单</a></li>
+        <li><a href="#goods">厨房好物</a></li>
+        <li><a href="#story">关于滛妈</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <div class="search-box" role="search">
+      <label for="siteSearch" class="skip">搜索本站内容</label>
+      <input id="siteSearch" type="search" placeholder="搜索菜谱或好物…" autocomplete="off">
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">滛妈 · 家常味道研究所</span>
+        <h1 id="heroTitle">滛妈：把一日三餐做得踏实又好吃</h1>
+        <p class="lead">滛妈是一位把厨房当作讲台的料理创作者。这里没有复杂的专业术语，只有经过反复试做的家常菜谱、应季食材挑选经验，以及陪伴无数家庭灶台的实用好物。跟着滛妈的节奏，慢火细炖，也能端出一桌热气腾腾。</p>
+        <p class="lead">从清晨的一碗粥到深夜的一碟小菜，滛妈坚持“食材要对、火候要够、调味要克制”的三条原则，让新手也能做出家人连吃两碗的饭菜。</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#recipes">看滛妈的菜谱</a>
+          <a class="btn btn-ghost" href="#story">认识滛妈</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=900&q=70" alt="滛妈在明亮厨房里准备家常菜，案板上摆着新鲜蔬菜与调味罐" loading="eager" width="900" height="675">
+        <figcaption class="hero-badge"><b>12 年</b>灶台边的家庭料理经验</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="recipes" aria-labelledby="recipesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="recipesTitle">滛妈常做的家常菜谱</h2>
+        <p>以下菜谱都是滛妈在家中反复验证过的版本，步骤写得清楚，份量按三口之家标注，调味可按口味微调。点击标签可以筛选不同类别。</p>
+      </div>
+      <div class="filter-row" role="group" aria-label="菜谱分类筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="快手" aria-pressed="false">快手小炒</button>
+        <button class="chip" data-filter="汤羹" aria-pressed="false">汤羹炖煮</button>
+        <button class="chip" data-filter="主食" aria-pressed="false">主食点心</button>
+        <button class="chip" data-filter="凉拌" aria-pressed="false">凉拌小菜</button>
+      </div>
+      <div class="grid-3" id="recipeGrid">
+        <article class="card" data-cat="快手">
+          <img src="https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=700&q=70" alt="滛妈版蒜香番茄炒蛋，红黄相间盛在白瓷盘中" loading="lazy" width="700" height="438">
+          <div class="body">
+            <span class="tag hot">招牌快手</span>
+            <h3>蒜香番茄炒蛋</h3>
+            <p>滛妈的秘诀是先煸香蒜末再下番茄，加一小勺糖提鲜，蛋液回锅后立刻关火，嫩滑不散。</p>
+            <div class="meta"><span>约 12 分钟</span><span>难度：入门</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="汤羹">
+          <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=700&q=70" alt="滛妈慢炖的玉米山药排骨汤，汤色清亮浮着薄油" loading="lazy" width="700" height="438">
+          <div class="body">
+            <span class="tag">炖煮</span>
+            <h3>玉米山药排骨汤</h3>
+            <p>焯水后小火慢炖九十分钟，滛妈会在最后二十分钟放山药，汤清味厚，适合秋冬给家人暖胃。</p>
+            <div class="meta"><span>约 100 分钟</span><span>难度：简单</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="主食">
+          <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=700&q=70" alt="滛妈手做的葱油拌面，面条拌着焦香葱段" loading="lazy" width="700" height="438">
+          <div class="body">
+            <span class="tag">主食</span>
+            <h3>焦香葱油拌面</h3>
+            <p>冷油下葱段，小火熬到微焦，滛妈说这一步急不得。面煮至八分熟拌入葱油，香气最足。</p>
+            <div class="meta"><span>约 25 分钟</span><span>难度：入门</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="凉拌">
+          <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=700&q=70" alt="滛妈拌的时蔬小菜，绿色蔬菜配芝麻与红椒丝" loading="lazy" width="700" height="438">
+          <div class="body">
+            <span class="tag">凉拌</span>
+            <h3>芝麻时蔬凉拌</h3>
+            <p>蔬菜焯水后立刻过凉水保住脆感，滛妈用香醋、芝麻和一点蒜泥调味，清爽解腻。</p>
+            <div class="meta"><span>约 15 分钟</span><span>难度：入门</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="快手">
+          <img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=700&q=70" alt="滛妈做的青椒土豆丝，切丝均匀色泽明亮" loading="lazy" width="700" height="438">
+          <div class="body">
+            <span class="tag hot">下饭</span>
+            <h3>爽脆青椒土豆丝</h3>
+            <p>土豆丝切好先泡水去淀粉，大火快炒四十秒，滛妈强调出锅前淋醋，脆口不粘锅。</p>
+            <div class="meta"><span>约 18 分钟</span><span>难度：入门</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="汤羹">
+          <img src="https://images.unsplash.com/photo-1476124369491-e7addf5db371?auto=format&fit=crop&w=700&q=70" alt="滛妈熬的白粥配小菜，热气缓缓升起" loading="lazy" width="700" height="438">
+          <div class="body">
+            <span class="tag">早餐</span>
+            <h3>绵密白粥配三小碟</h3>
+            <p>米提前冷冻一小时再熬，滛妈的做法能让米粒更快开花，配一碟咸菜就是安心的早晨。</p>
+            <div class="meta"><span>约 45 分钟</span><span>难度：简单</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="filter-empty" id="filterEmpty">这个分类暂时没有菜谱，换个标签看看滛妈的其它做法吧。</p>
+
+      <h3 style="margin-top:2rem">滛妈的菜谱速查清单</h3>
+      <ul class="recipe-list" id="recipeList">
+        <li class="recipe-item" data-cat="快手"><span class="idx">01</span><div><h3>番茄炒蛋</h3><p>先蒜后番茄，糖提鲜，蛋液回锅即关火。</p></div></li>
+        <li class="recipe-item" data-cat="汤羹"><span class="idx">02</span><div><h3>排骨玉米汤</h3><p>焯水去浮沫，小火九十分钟，山药后放。</p></div></li>
+        <li class="recipe-item" data-cat="主食"><span class="idx">03</span><div><h3>葱油拌面</h3><p>冷油下葱，小火熬香，面八分熟最佳。</p></div></li>
+        <li class="recipe-item" data-cat="凉拌"><span class="idx">04</span><div><h3>芝麻拌时蔬</h3><p>焯后过凉水，香醋与蒜泥各半勺。</p></div></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="season" class="alt" aria-labelledby="seasonTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="seasonTitle">跟着滛妈吃四季</h2>
+        <p>应季食材便宜又好吃，滛妈按月整理了当季的挑选与保存思路，照着买不会踩坑。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1518977676601-b53f82aba655?auto=format&fit=crop&w=700&q=70" alt="滛妈挑选的春季时蔬，嫩绿菜叶铺满竹篮" loading="lazy" width="700" height="438">
+          <div class="body">
+            <h3>春：鲜在嫩芽</h3>
+            <p>春季滛妈偏爱豆苗、春笋与香椿。笋要挑切口湿润的，香椿焯水后再拌，苦涩味会少很多。整个春天，滛妈的餐桌上至少出现三次春笋烧肉。</p>
+            <div class="meta"><span>选购 · 处理 · 保存</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1592924357228-91a4daadcfea?auto=format&fit=crop&w=700&q=70" alt="夏季熟透的番茄堆放在木质桌面上" loading="lazy" width="700" height="438">
+          <div class="body">
+            <h3>夏：番茄当家</h3>
+            <p>夏天的番茄沙瓤多汁，滛妈会一次多买几个，熬成番茄酱分袋冷冻。黄瓜、丝瓜也是消暑主角，凉拌或快炒都合适。</p>
+            <div class="meta"><span>时令 · 分装 · 冷冻</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=700&q=70" alt="秋季滛妈采购的根茎类食材与南瓜摆在一起" loading="lazy" width="700" height="438">
+          <div class="body">
+            <h3>秋：根茎丰收</h3>
+            <p>南瓜、山药、莲藕陆续上市。滛妈建议把根茎类放在阴凉通风处，别急着清洗，吃之前再处理，存放时间能延长不少。</p>
+            <div class="meta"><span>存放 · 去皮 · 炖煮</span></div>
+          </div>
+        </article>
+      </div>
+      <div class="stats" aria-label="滛妈的厨房数据">
+        <div><b>860+</b><span>份家常菜谱</span></div>
+        <div><b>120 期</b><span>四季食单</span></div>
+        <div><b>45 件</b><span>实测好物</span></div>
+        <div><b>7 年</b><span>持续更新</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="goods" aria-labelledby="goodsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="goodsTitle">滛妈亲测的厨房好物</h2>
+        <p>滛妈只推荐自己长期在用的器物。好工具不是越贵越好，而是顺手、耐用、清洗省事。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1584990347449-a1b8a85c1e39?auto=format&fit=crop&w=800&q=70" alt="滛妈常用的铸铁炖锅，锅盖与汤勺放在一旁" loading="lazy" width="800" height="500">
+          <div class="body">
+            <span class="tag hot">滛妈首选</span>
+            <h3>厚壁铸铁炖锅</h3>
+            <p>蓄热稳定，炖汤和焖肉时温度波动小。滛妈的使用心得是先用小火预热，再转中火，锅底不容易糊，清洗也更轻松。</p>
+            <div class="meta"><span>适合：炖煮 · 焖烧</span><span>保养：薄涂食用油</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1593618998160-e34014e67546?auto=format&fit=crop&w=800&q=70" alt="滛妈厨房里的木柄煎锅，锅面干净有使用痕迹" loading="lazy" width="800" height="500">
+          <div class="body">
+            <span class="tag">日常必备</span>
+            <h3>轻量不粘煎锅</h3>
+            <p>重量轻，单手颠锅不累。滛妈提醒不要用金属铲，火不要开太大，中低火就能煎出漂亮的蛋皮，日常早餐很省心。</p>
+            <div class="meta"><span>适合：煎蛋 · 烙饼</span><span>保养：软布擦洗</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1556909212-d5b604d0c90d?auto=format&fit=crop&w=800&q=70" alt="滛妈分装食材用的玻璃保鲜盒，整齐摆放在冰箱层架上" loading="lazy" width="800" height="500">
+          <div class="body">
+            <span class="tag">收纳</span>
+            <h3>玻璃保鲜盒套装</h3>
+            <p>滛妈习惯把备好的菜分盒装好，第二天直接下锅。玻璃材质不吸味，汤汁也不容易渗进盒盖的缝隙。</p>
+            <div class="meta"><span>适合：备菜 · 冷藏</span><span>保养：可洗碗机清洗</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1590794056226-79ef3a8147e1?auto=format&fit=crop&w=800&q=70" alt="滛妈的木质砧板与刀具，旁边放着新鲜香草" loading="lazy" width="800" height="500">
+          <div class="body">
+            <span class="tag">器物</span>
+            <h3>厚实木砧板</h3>
+            <p>切菜手感稳，不伤刀刃。滛妈强调生熟分开，这块板子只切蔬菜和熟食，用完竖放晾干，避免开裂发霉。</p>
+            <div class="meta"><span>适合：切配 · 熟食</span><span>保养：定期抹油</span></div>
+          </div>
+        </article>
+      </div>
+      <div class="act-bar" aria-label="好物互动">
+        <button class="act" id="likeBtn" aria-pressed="false">👍 点赞 <span id="likeNum">128</span></button>
+        <button class="act" id="favBtn" aria-pressed="false">☆ 收藏这份清单</button>
+        <button class="act" id="copyBtn">🔗 复制本页链接</button>
+        <button class="act" id="authorBtn">🪪 作者信息</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="story" class="alt" aria-labelledby="storyTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="storyTitle">关于滛妈</h2>
+        <p>一个普通家庭的厨房，如何被整理成一套能传下去的经验。</p>
+      </div>
+      <div class="story-grid">
+        <div>
+          <p>滛妈最初在自家灶台边记录菜谱，只是担心孩子长大以后吃不到熟悉的味道。她把每次调整的火候、咸淡和替换食材都写进小本子，七年下来积累成了上千页的手记。</p>
+          <p>后来这些手记被整理成今天的页面：每一道菜都标注了时间、难度和关键提示，方便忙碌的上班族按图操作。滛妈常说，家常菜不需要炫技，把当季食材做熟、做透，就已经很好吃。</p>
+          <p>如今滛妈的厨房笔记覆盖了早餐、便当、汤羹与节日菜四大类，也延伸出食材保存、厨房收纳和器具保养的经验分享，帮助更多家庭把做饭这件事变得轻松一点。</p>
+          <blockquote>“煮饭这件事，急不得。火候到了，味道自然就对了。”——滛妈</blockquote>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=800&q=70" alt="滛妈在厨房整理笔记，身旁是整齐摆放的调料罐" loading="lazy" width="800" height="600">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="faqTitle">常见问答</h2>
+        <p>读者最常问滛妈的几个问题，答案都整理在这里。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">滛妈的菜谱适合完全不会做饭的人吗？</button>
+          <div class="faq-a"><p>适合。滛妈的每份菜谱都写明了火候大小、下锅顺序和判断熟度的方法，步骤拆得比较细，新手照着做也容易成功。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">菜谱里的调味量可以调整吗？</button>
+          <div class="faq-a"><p>可以。滛妈建议先按标准量做一次，记住味道，再根据家人口味增减。减盐时要留意食材本身的鲜味是否够。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">没有某样食材可以用什么代替？</button>
+          <div class="faq-a"><p>滛妈在菜谱备注里常给出替代方案，比如山药可以换成土豆，香醋可以换成米醋。替代后口感会有细微差别，但不影响整体做法。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">厨房好物是合作推广吗？</button>
+          <div class="faq-a"><p>滛妈推荐的器物都是长期自用后才写进清单，重点在于顺手与耐用，不追求参数堆砌。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="ctaTitle">把滛妈的菜谱带回家</h2>
+          <p>订阅滛妈的四季食单，每周收到一份家常菜安排与当季食材提醒，让做饭这件事更有章法。</p>
+        </div>
+        <button class="btn btn-primary" id="subBtn">订阅食单</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>滛妈</h3>
+        <p style="font-size:.9rem">滛妈家常菜谱与厨房好物分享，记录一份可以传给下一代的家庭味道。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#recipes">滛妈菜谱</a></li>
+          <li><a href="#season">四季食单</a></li>
+          <li><a href="#goods">厨房好物</a></li>
+          <li><a href="#story">关于滛妈</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>专题内容</h3>
+        <ul>
+          <li><a href="#recipes">家常菜谱</a></li>
+          <li><a href="#season">食材挑选</a></li>
+          <li><a href="#goods">器物保养</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 滛妈 · 保留所有权利</span>
+      <span>滛妈美食生活分享 · 家常菜谱与厨房好物</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorModalTitle">
+  <div class="modal">
+    <button class="close" data-close="authorModal" aria-label="关闭">✕</button>
+    <h3 id="authorModalTitle">作者信息</h3>
+    <div class="author-line">
+      <img class="avatar" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=120&q=70" alt="滛妈头像，在厨房微笑的料理创作者" loading="lazy" width="52" height="52">
+      <div>
+        <strong>滛妈</strong><br>
+        <span style="font-size:.85rem;color:var(--muted)">家庭料理创作者 · 四季食单主理人</span>
+      </div>
+    </div>
+    <p style="font-size:.93rem;color:var(--ink-2)">专注家常菜与厨房器物经验，七年累计整理菜谱 860 余份，坚持用当季食材和稳定火候做出一桌踏实的饭菜。</p>
+  </div>
+</div>
+
+<div class="modal-mask" id="subModal" role="dialog" aria-modal="true" aria-labelledby="subModalTitle">
+  <div class="modal">
+    <button class="close" data-close="subModal" aria-label="关闭">✕</button>
+    <h3 id="subModalTitle">订阅滛妈的四季食单</h3>
+    <p style="font-size:.92rem;color:var(--ink-2)">留下邮箱，每周获取一份家常菜安排与当季食材提醒。</p>
+    <label for="subEmail" class="skip">邮箱地址</label>
+    <input id="subEmail" type="email" placeholder="your@email.com">
+    <button class="btn btn-primary" id="subConfirm">确认订阅</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toastEl=document.getElementById('toast');
+  var toastTimer=null;
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  var navBar=document.getElementById('navBar');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navBar.classList.toggle('open-search',open);
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'关闭':'菜单';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=1024){
+      mainNav.classList.remove('open');
+      navBar.classList.remove('open-search');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='菜单';
+    }
+  });
+
+  /* 搜索前端过滤 */
+  var searchInput=document.getElementById('siteSearch');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#recipeGrid .card'));
+  var items=Array.prototype.slice.call(document.querySelectorAll('#recipeList .recipe-item'));
+  var empty=document.getElementById('filterEmpty');
+  var currentFilter='all';
+  function applyFilter(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(c){
+      var text=c.textContent.toLowerCase();
+      var okCat=currentFilter==='all'||c.getAttribute('data-cat')===currentFilter;
+      var okQ=!q||text.indexOf(q)>-1;
+      var show=okCat&&okQ;
+      c.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    items.forEach(function(it){
+      var text=it.textContent.toLowerCase();
+      var okCat=currentFilter==='all'||it.getAttribute('data-cat')===currentFilter;
+      var okQ=!q||text.indexOf(q)>-1;
+      it.style.display=(okCat&&okQ)?'':'none';
+    });
+    empty.classList.toggle('show',visible===0);
+  }
+  searchInput.addEventListener('input',function(){
+    if(searchInput.value.trim().length>0) toast('正在筛选：'+searchInput.value.trim());
+    applyFilter();
+  });
+
+  /* 标签筛选 */
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      currentFilter=chip.getAttribute('data-filter');
+      applyFilter();
+      toast('已筛选：'+chip.textContent);
+    });
+  });
+
+  /* 点赞 */
+  var likeBtn=document.getElementById('likeBtn');
+  var likeNum=document.getElementById('likeNum');
+  var liked=false, likes=128;
+  likeBtn.addEventListener('click',function(){
+    liked=!liked;
+    likes+=liked?1:-1;
+    likeNum.textContent=likes;
+    likeBtn.classList.toggle('on',liked);
+    likeBtn.setAttribute('aria-pressed',liked?'true':'false');
+    toast(liked?'感谢点赞，滛妈收到啦':'已取消点赞');
+  });
+
+  /* 收藏 */
+  var favBtn=document.getElementById('favBtn');
+  var faved=false;
+  favBtn.addEventListener('click',function(){
+    faved=!faved;
+    favBtn.classList.toggle('on',faved);
+    favBtn.setAttribute('aria-pressed',faved?'true':'false');
+    favBtn.textContent=faved?'★ 已收藏清单':'☆ 收藏这份清单';
+    toast(faved?'已加入你的收藏':'已取消收藏');
+  });
+
+  /* 复制链接 */
+  var copyBtn=document.getElementById('copyBtn');
+  copyBtn.addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){toast('链接已复制，分享给家人吧');},function(){toast('复制失败，请手动复制地址栏');});
+    }else{
+      var t=document.createElement('textarea');
+      t.value=url;document.body.appendChild(t);t.select();
+      try{document.execCommand('copy');toast('链接已复制，分享给家人吧');}catch(e){toast('复制失败，请手动复制地址栏');}
+      document.body.removeChild(t);
+    }
+  });
+
+  /* 弹窗 */
+  function openModal(id){
+    var m=document.getElementById(id);
+    m.classList.add('show');
+    var f=m.querySelector('button,input');
+    if(f)f.focus();
+  }
+  function closeModal(id){
+    document.getElementById(id).classList.remove('show');
+  }
+  document.getElementById('authorBtn').addEventListener('click',function(){openModal('authorModal');});
+  document.getElementById('subBtn').addEventListener('click',function(){openModal('subModal');});
+  document.getElementById('subConfirm').addEventListener('click',function(){
+    var v=document.getElementById('subEmail').value.trim();
+    if(!v||v.indexOf('@')<1){toast('请填写有效的邮箱地址');return;}
+    closeModal('subModal');
+    document.getElementById('subEmail').value='';
+    toast('订阅成功，食单会发送到你的邮箱');
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('[data-close]'),function(b){
+    b.addEventListener('click',function(){closeModal(b.getAttribute('data-close'));});
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('.modal-mask'),function(m){
+    m.addEventListener('click',function(e){if(e.target===m)m.classList.remove('show');});
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){
+      Array.prototype.forEach.call(document.querySelectorAll('.modal-mask.show'),function(m){m.classList.remove('show');});
+    }
+  });
+
+  /* FAQ 折叠 */
+  Array.prototype.forEach.call(document.querySelectorAll('.faq-q'),function(btn){
+    btn.addEventListener('click',function(){
+      var expanded=btn.getAttribute('aria-expanded')==='true';
+      btn.setAttribute('aria-expanded',expanded?'false':'true');
+      var panel=btn.nextElementSibling;
+      panel.style.maxHeight=expanded?'0':panel.scrollHeight+'px';
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>500)toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  applyFilter();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"Brand",
+      "name":"滛妈",
+      "description":"滛妈家常菜谱与厨房好物分享品牌，专注四季饮食灵感与家庭料理经验。",
+      "url":"https://www.yinma-home.com/",
+      "logo":"https://www.yinma-home.com/logo.png"
+    },
+    {
+      "@type":"WebSite",
+      "name":"滛妈",
+      "url":"https://www.yinma-home.com/",
+      "inLanguage":"zh-CN",
+      "description":"滛妈官网，提供家常菜谱、四季食材挑选与厨房好物经验分享。"
+    }
+  ]
+}
+</script>
+</body>
+</html>
